@@ -1,16 +1,37 @@
-## Hi there 👋
+💫 About Me:
+Hi 👋 I’m Muskan
 
-<!--
-**Muskan7988/Muskan7988** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science & Engineering Student
 
-Here are some ideas to get you started:
+💻 Passionate about coding and technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently learning:
+- Python
+- SQL
+- Data Analytics
+- Git & GitHub
+
+📊 Interested in:
+- Data Science
+- Machine Learning
+- Web Development
+
+🚀 Always learning new technologies and building projects.
+
+🎯 Goal:
+To become a Data Analyst and create impactful software solutions.
+
+📫 Connect with me on LinkedIn.
+🌐 Socials:
+LinkedIn [Mastodon](https://mastodon.social/@Muskan Kashyap) email
+
+💻 Tech Stack:
+C C++ Java Python Oracle Apache Tomcat MySQL Canva Adobe Acrobat Reader Matplotlib NumPy Pandas scikit-learn Scipy GitHub Git
+
+📊 GitHub Stats:
+
+
+
+
+
+
