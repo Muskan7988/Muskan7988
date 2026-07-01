@@ -1,37 +1,18 @@
-💫 About Me:
-Hi 👋 I’m Muskan
-
-🎓 Computer Science & Engineering Student
-
-💻 Passionate about coding and technology.
-
-🌱 Currently learning:
-- Python
-- SQL
-- Data Analytics
-- Git & GitHub
-
-📊 Interested in:
-- Data Science
-- Machine Learning
-- Web Development
-
-🚀 Always learning new technologies and building projects.
-
-🎯 Goal:
-To become a Data Analyst and create impactful software solutions.
-
-📫 Connect with me on LinkedIn.
-🌐 Socials:
-LinkedIn [Mastodon](https://mastodon.social/@Muskan Kashyap) email
-
-💻 Tech Stack:
-C C++ Java Python Oracle Apache Tomcat MySQL Canva Adobe Acrobat Reader Matplotlib NumPy Pandas scikit-learn Scipy GitHub Git
-
-📊 GitHub Stats:
+# 💫 About Me:
+# Hi there! 👋 I'm Muskan<br><br>I'm a passionate **Computer Science and Engineering (CSE)** student who enjoys learning new technologies and solving real-world problems through programming. I have a strong interest in **Python programming, Data Analytics, SQL, and Web Development**, and I'm continuously expanding my knowledge by working on hands-on projects and exploring modern tools and technologies.<br><br>Currently, I'm enhancing my skills in **Python, SQL, Pandas, NumPy, Matplotlib, Git, and GitHub**, while building projects that strengthen my problem-solving abilities and practical experience. I believe in continuous learning, writing clean and efficient code, and applying technology to create meaningful solutions.<br><br>I'm always excited to collaborate on beginner-friendly and open-source projects, connect with fellow developers, and learn from the programming community. My long-term goal is to become a skilled **Data Analyst** and Software Developer, contributing to innovative projects that make a positive impact.<br><br>🚀 **Always learning, always building, and always growing.**<br>
 
 
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/muskan-kashyap-84783a375) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:muskankashyap7988@gmail.com) 
 
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Adobe Acrobat Reader](https://img.shields.io/badge/Adobe%20Acrobat%20Reader-EC1C24.svg?style=for-the-badge&logo=Adobe%20Acrobat%20Reader&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=Muskan7988&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=Muskan7988&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Muskan7988&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
+---
+[![](https://komarev.com/ghpvc/?username=Muskan7988&icon=0&color=0)](https://visitcount.itsvg.in)
 
-
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
